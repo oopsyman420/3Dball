@@ -6,6 +6,12 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/_Project/Scenes/S0.unity
+    guid: 69ec37dae18ee6142821405cbeefa78f
+  - enabled: 1
+    path: Assets/_Project/Scenes/RollABall.unity
+    guid: 68f7a4a1df441244b923cb74d00669bb
+  - enabled: 1
     path: Assets/_Project/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
   m_configObjects:
