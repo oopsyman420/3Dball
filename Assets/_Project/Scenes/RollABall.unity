@@ -2990,9 +2990,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   speed: 10
-  scoreText: {fileID: 269151827}
-  winText: {fileID: 82253758}
-  targetScore: 6
   "\u6536\u96C6\u97F3\u6548": {fileID: 8300000, guid: b8d4ff04c3debb94aa64dada12a51398, type: 3}
   "Win\u97F3\u6548": {fileID: 8300000, guid: 234d18cce3a74b14492df4634992e773, type: 3}
 --- !u!82 &1426767322
@@ -3672,6 +3669,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::S1Mgr
   btnMain: {fileID: 70842498}
+  btnRestart: {fileID: 868345718}
+  btnBackToMenu: {fileID: 221679657}
+  scoreText: {fileID: 269151827}
+  winPanel: {fileID: 1368704012}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
