@@ -37,7 +37,7 @@ public class S1Mgr : MonoBehaviour
 
     private void OnBtnRestartClick()
     {
-        SceneManager.LoadScene("S1");
+        SceneManager.LoadScene("RollABall");
     }
 
     private void OnMainClick()
